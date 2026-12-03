@@ -2,7 +2,6 @@ import tensorflow as tf
 from tensorflow.keras import layers, models
 from tensorflow.keras.optimizers import Adam
 
-
 def build_model(input_shape=(150, 150, 3), num_classes=5):
 
     model = models.Sequential([
